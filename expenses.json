@@ -1,0 +1,51 @@
+[
+    {
+        "id": 1,
+        "date": "2026-08-01T10:30:00",
+        "category": "Food",
+        "description": "Breakfast",
+        "amount": 120.0
+    },
+    {
+        "id": 2,
+        "date": "2026-08-02T14:15:00",
+        "category": "Transport",
+        "description": "Uber to college",
+        "amount": 250.0
+    },
+    {
+        "id": 3,
+        "date": "2026-08-03T19:45:00",
+        "category": "Entertainment",
+        "description": "Movie ticket",
+        "amount": 350.0
+    },
+    {
+        "id": 4,
+        "date": "2026-08-05T09:20:00",
+        "category": "Food",
+        "description": "Lunch",
+        "amount": 200.0
+    },
+    {
+        "id": 5,
+        "date": "2026-08-07T17:30:00",
+        "category": "Shopping",
+        "description": "Notebook",
+        "amount": 180.0
+    },
+    {
+        "id": 7,
+        "date": "2026-08-10T19:49:16.539360",
+        "category": "Food",
+        "description": "Lunch",
+        "amount": 250.0
+    },
+    {
+        "id": 8,
+        "date": "2026-08-12T18:59:48.264578",
+        "category": "Entertaiment",
+        "description": "Netflix subscription",
+        "amount": 250.0
+    }
+]

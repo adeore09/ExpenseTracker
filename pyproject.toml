@@ -1,0 +1,10 @@
+[project]
+name = "pythonproject"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "file>=0.3.0",
+    "rich>=15.0.0",
+    "tinker>=0.25.0",
+    "ttkbootstrap>=2.2.0",
+]
